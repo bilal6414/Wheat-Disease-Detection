@@ -1,0 +1,44 @@
+# Model checkpoints and results
+models/*.pth
+models/*.pt
+results/
+!results/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Jupyter notebooks
+.ipynb_checkpoints
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment
+.env
+venv/
+env/
+ENV/
+
+# Data (uncomment if you want to ignore processed data)
+# Dataset/processed/
+# Dataset/augmented/
