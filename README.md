@@ -8,7 +8,7 @@ This project implements a semantic segmentation model to identify diseased areas
 - **Background/Healthy**: Pixels belonging to healthy wheat plants
 - **Disease**: Pixels showing signs of wheat diseases
 
-## Installation & Setup
+## 🚀 Installation & Setup
 
 ### Prerequisites
 
@@ -55,22 +55,22 @@ Input (256x256x3)
    ┌─── Conv3x3 ── BatchNorm ── ReLU ── Dropout ── Conv3x3 ── BatchNorm ── ReLU ── Dropout ─┐
    │                                                                                       │
    ↓                                                                                       ↓
-MaxPool2x2                                                                                UpConv2x2
+MaxPool2x2                                                                        UpConv2x2
    ↓                                                                                       ↑
    ┌─── Conv3x3 ── BatchNorm ── ReLU ── Dropout ── Conv3x3 ── BatchNorm ── ReLU ── Dropout ─┐
    │                                                                                       │
    ↓                                                                                       ↓
-MaxPool2x2                                                                                UpConv2x2
+MaxPool2x2                                                                        UpConv2x2
    ↓                                                                                       ↑
    ┌─── Conv3x3 ── BatchNorm ── ReLU ── Dropout ── Conv3x3 ── BatchNorm ── ReLU ── Dropout ─┐
    │                                                                                       │
    ↓                                                                                       ↓
-MaxPool2x2                                                                                UpConv2x2
+MaxPool2x2                                                                        UpConv2x2
    ↓                                                                                       ↑
    ┌─── Conv3x3 ── BatchNorm ── ReLU ── Dropout ── Conv3x3 ── BatchNorm ── ReLU ── Dropout ─┐
    │                                                                                       │
    ↓                                                                                       ↓
-MaxPool2x2                                                                                UpConv2x2
+MaxPool2x2                                                                        UpConv2x2
    ↓                                                                                       ↑
    ┌─── Conv3x3 ── BatchNorm ── ReLU ── Dropout ── Conv3x3 ── BatchNorm ── ReLU ── Dropout ─┐
    │                                                                                       │
@@ -112,31 +112,6 @@ Dataset/
 - **Binary Classification**: Healthy vs Diseased pixels
 - **Image Format**: JPEG images with PNG masks
 - **Resolution**: Variable (resized to 256×256 during training)
-
-## 🚀 Installation & Setup
-
-### Prerequisites
-
-- Python 3.7+
-- CUDA-compatible GPU (recommended for training)
-
-### Installation
-
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/bilal6414/Wheat-Disease-Detection.git
-   cd Wheat-Disease-Detection
-   ```
-
-2. **Install dependencies**:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **Verify installation**:
-   ```bash
-   python -c "import torch; print('PyTorch version:', torch.__version__)"
-   ```
 
 ## 🏃‍♂️ Training
 
@@ -293,11 +268,11 @@ torch.backends.cudnn.benchmark = True
 torch.backends.cudnn.enabled = True
 ```
 
-##  License
+## 📄 License
 
 This project is released under the MIT License. See LICENSE file for details.
 
-##  Contributing
+## 🤝 Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -305,18 +280,14 @@ This project is released under the MIT License. See LICENSE file for details.
 4. Push to the branch
 5. Create a Pull Request
 
-##  Contact
+## 📞 Contact
 
 For questions or issues, please open a GitHub issue or contact the maintainers.
 
-##  Future Improvements
+## 🚀 Future Improvements
 
 - [ ] Implement ensemble methods
 - [ ] Add attention mechanisms
 - [ ] Support for multi-class segmentation
 - [ ] Real-time inference optimization
 - [ ] Cross-validation implementation
-
-
-
- 
