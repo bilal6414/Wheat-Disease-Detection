@@ -19,8 +19,8 @@ This project implements a semantic segmentation model to identify diseased areas
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
-   cd wheat-disease-segmentation
+   git clone https://github.com/bilal6414/Wheat-Disease-Detection.git
+   cd Wheat-Disease-Detection
    ```
 
 2. **Install dependencies**:
@@ -31,6 +31,16 @@ This project implements a semantic segmentation model to identify diseased areas
 3. **Verify installation**:
    ```bash
    python -c "import torch; print('PyTorch version:', torch.__version__)"
+   ```
+
+4. **Setup dataset**:
+   ```bash
+   # Create Dataset directory structure
+   mkdir -p Dataset/train/images Dataset/train/masks Dataset/test/images Dataset/test/masks
+
+   # Place your wheat disease images and masks in the appropriate directories
+   # Images should be in JPG format, masks in PNG format
+   # Each image should have a corresponding mask with the same filename
    ```
 
 ## 🏗️ Architecture
@@ -114,8 +124,8 @@ Dataset/
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
-   cd wheat-disease-segmentation
+   git clone https://github.com/bilal6414/Wheat-Disease-Detection.git
+   cd Wheat-Disease-Detection
    ```
 
 2. **Install dependencies**:
@@ -216,7 +226,7 @@ Val Loss: 0.3123, Dice: 0.7890, IoU: 0.6876
 ## 🛠️ Project Structure
 
 ```
-wheat-disease-segmentation/
+Wheat-Disease-Detection/
 ├── src/
 │   ├── unet_model.py      # U-Net architecture implementation
 │   ├── data_loader.py     # Data loading and augmentation
