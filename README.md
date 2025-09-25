@@ -293,11 +293,11 @@ torch.backends.cudnn.benchmark = True
 torch.backends.cudnn.enabled = True
 ```
 
-## 📝 License
+##  License
 
 This project is released under the MIT License. See LICENSE file for details.
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -305,11 +305,11 @@ This project is released under the MIT License. See LICENSE file for details.
 4. Push to the branch
 5. Create a Pull Request
 
-## 📧 Contact
+##  Contact
 
 For questions or issues, please open a GitHub issue or contact the maintainers.
 
-## 🔬 Future Improvements
+##  Future Improvements
 
 - [ ] Implement ensemble methods
 - [ ] Add attention mechanisms
@@ -317,9 +317,6 @@ For questions or issues, please open a GitHub issue or contact the maintainers.
 - [ ] Real-time inference optimization
 - [ ] Cross-validation implementation
 
----
 
-**Note**: This project is designed for research and educational purposes. For production use, additional validation and testing is recommended.
-#   W h e a t - D i s e a s e - D e t e c t i o n 
- 
+
  
