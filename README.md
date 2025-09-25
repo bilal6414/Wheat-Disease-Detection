@@ -310,5 +310,6 @@ For questions or issues, please open a GitHub issue or contact the maintainers.
 ---
 
 **Note**: This project is designed for research and educational purposes. For production use, additional validation and testing is recommended.
-#   W h e a t - D i s e a s e - D e t e c t i o n  
+#   W h e a t - D i s e a s e - D e t e c t i o n 
+ 
  

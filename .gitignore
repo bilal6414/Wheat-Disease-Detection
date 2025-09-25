@@ -40,5 +40,6 @@ env/
 ENV/
 
 # Data (uncomment if you want to ignore processed data)
+Dataset/
 # Dataset/processed/
 # Dataset/augmented/
